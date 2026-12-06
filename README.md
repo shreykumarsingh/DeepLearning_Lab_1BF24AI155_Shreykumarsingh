@@ -10,11 +10,3 @@ Repository for Deep Learning Lab programs.
 - **Department:** AIML
 - **Subject:** Deep Learning (24AM5PCDEL)
 
-## Directory Structure
-
-- `lab_program_1/`
-- `lab_program_2/`
-- `lab_program_3/`
-- `lab_program_4/`
-- `lab_program_5/`
-- `lab_program_6/`
