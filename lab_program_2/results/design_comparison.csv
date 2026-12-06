@@ -1,0 +1,6 @@
+Config,Params,Val acc,Test acc,Time (s)
+k=3 same pool (baseline),620810,0.7968,0.7941,29
+k=5 same pool,786186,0.8028,0.8026,49
+k=7 same pool,1034250,0.7974,0.7906,61
+k=3 valid pool,227594,0.7738,0.7850,16
+k=3 same stride-2 conv,620810,0.7508,0.7491,11

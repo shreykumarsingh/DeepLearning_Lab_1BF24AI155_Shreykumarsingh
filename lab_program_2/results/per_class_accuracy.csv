@@ -1,0 +1,11 @@
+Class,Test accuracy
+cat,0.641
+bird,0.713
+dog,0.744
+deer,0.812
+airplane,0.841
+horse,0.853
+frog,0.860
+truck,0.893
+ship,0.897
+automobile,0.907
