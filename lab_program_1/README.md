@@ -7,18 +7,6 @@
 **Colab notebook:** [Open in Google Colab](https://colab.research.google.com/drive/102UQd-E_mISAn6muE6_JdMi0iKQkAKw7?usp=sharing)
 
 
-## Contents
-1. [Overview](#1-overview)
-2. [Folder structure](#2-folder-structure)
-3. [Setup and experimental design](#3-setup-and-experimental-design)
-4. [Part A: Batch, stochastic and mini-batch GD](#part-a-batch-stochastic-and-mini-batch-gd)
-5. [Part B: Optimizers and learning-rate schedules](#part-b-optimizers-and-learning-rate-schedules)
-6. [Part C: Overfitting and regularization](#part-c-overfitting-and-regularization)
-7. [Part D: Early stopping](#part-d-early-stopping)
-8. [Part E: Plain vs residual MLP](#part-e-plain-vs-residual-mlp)
-9. [Summary, conclusion and limitations](#summary-and-conclusion)
-10. [How to run and tools used](#how-to-run-and-tools-used)
-
 ---
 
 ## 1. Overview
