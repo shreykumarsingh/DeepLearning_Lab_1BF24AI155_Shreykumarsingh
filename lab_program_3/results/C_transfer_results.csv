@@ -1,0 +1,5 @@
+Config,TrainableParams,ValAcc,TestAcc,Time_s
+Frozen (head only),12810,0.842,0.8391,20
+Partial FT (last 2 blocks),898890,0.862,0.857,20
+Partial FT (last 5 blocks),1694154,0.897,0.8926,23
+Scratch residual CNN (no pretraining),1176746,0.793,0.7536,41
