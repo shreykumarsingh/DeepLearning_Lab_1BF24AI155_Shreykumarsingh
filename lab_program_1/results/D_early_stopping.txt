@@ -1,0 +1,1 @@
+Stopped at 13 | best epoch 6 | test acc 0.8055
